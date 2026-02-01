@@ -4,9 +4,9 @@ Una aplicación interactiva que demuestra las nuevas características de React 1
 
 ## 🌐 Demo en vivo
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/45bf52-frabjous-blancmange/deploy-status)](https://frabjous-blancmange-45bf52.netlify.app/)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/45bf52-frabjous-blancmange/deploy-status)](https://react-pokedex-christiandd.netlify.app/)
 
-**👉 [Ver demo en vivo](https://frabjous-blancmange-45bf52.netlify.app/)**
+**👉 [Ver demo en vivo](https://react-pokedex-christiandd.netlify.app/)**
 
 ## 🚀 Características
 
